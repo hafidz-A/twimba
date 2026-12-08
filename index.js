@@ -25,7 +25,7 @@ document.addEventListener('click', function(e){
 })
   
 function handleDeleteClick(tweetId){
-    const dataTweets = dataTweets.filter(function(tweet){
+    dataTweets = dataTweets.filter(function(tweet){
         return tweet.uuid !== tweetId
     })
 
